@@ -38,6 +38,7 @@
 
 
 document.addEventListener('DOMContentLoaded', function() {
+
     // Seleção dos elementos HTML
     const nameElement = document.querySelector('#name');
     const usernameElement = document.querySelector('#username');

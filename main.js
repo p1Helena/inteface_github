@@ -55,6 +55,11 @@ document.addEventListener('DOMContentLoaded', function() {
         // Recebe a resposta da requisição
         .then(function(res) {
 
+            // Verifica se a requisição foi bem-sucedida
+            if (!res.ok) {
+                throw new Error(`Erro HTTP: ${res.status}`);
+            }
+
             // Converte a resposta JSON em um objeto JavaScript
             return res.json();
         })
@@ -70,5 +75,10 @@ document.addEventListener('DOMContentLoaded', function() {
             followersElement.innerText = json.followers;
             followingElement.innerText = json.following;
             linkElement.href = json.html_url;
+        })
+
+        // Tratamento de erros
+        .catch(function(erro) {
+            console.error('Erro ao buscar os dados do GitHub:', erro);
         })
 })

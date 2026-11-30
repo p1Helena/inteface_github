@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Github</title>
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <header class="text-center">
+        <div class="container position-relative mx-auto w-100">
+
+            <!-- Foto de perfil -->
+            <img class="profile-avatar rounded-circle mb-4" id="avatar" src="" alt="Foto de perfil">
+
+            <!-- Nome e usuário -->
+            <h1 class="profile-name fs-2" id="name"></h1>
+            <h2 class="profile-username mt-3" id="username"></h2>
+
+            <!-- Informações do Github -->
+            <ul class="numbers row g-0 list-unstyled mb-0">
+                <li class="numbers-item col-4 fw-bold">
+                    <h4>Repositórios</h4>
+                    <span id="repos"></span>
+                </li>
+                <li class="numbers-item col-4 fw-bold">
+                    <h4>Seguidores</h4>
+                    <span id="followers"></span>
+                </li>
+                <li class="numbers-item col-4 fw-bold">
+                    <h4>Seguindo</h4>
+                    <span id="following"></span>
+                </li>
+            </ul>
+
+            <!-- Link para o perfil -->
+            <a href="#" class="profile-link py-2 px-3 mt-4 d-inline-block text-decoration-none rounded-3" id="link" target="_blank" rel="noopener noreferrer">
+                <i class="bi bi-github me-2"></i>
+                Ver no Github
+            </a>
+        </div>
+    </header>
+
+<footer class="footer mt-auto text-center py-5">
+    <div class="container">
+        <p class="mb-3">
+            © 2026 Patrícia Cruz. Projeto desenvolvido para fins educacionais.
+        </p>
+
+        <ul class="d-flex justify-content-center gap-3 list-unstyled mb-0 py-2">
+            <li>
+                <a href="http://www.linkedin.com/in/pattríciacruz"
+                    class="text-decoration-none"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn">
+                    <i class="bi bi-linkedin fs-4"></i>
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/p1Helena"
+                    class="text-decoration-none"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub">
+                    <i class="bi bi-github fs-4"></i>
+                </a>
+            </li>
+        </ul>
+    </div>
+</footer>
+
+    <!-- JavaScript -->
+    <script src="./main.js"></script>
+</body>
+</html>

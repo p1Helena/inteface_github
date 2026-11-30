@@ -1,0 +1,56 @@
+/* Variáveis de cores */
+:root {
+    --header-color: #01a3a4;
+    --bg-color: #eee;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: sans-serif;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(var(--header-color) 30vh, var(--bg-color) 30vh);
+    padding-top: 15vh;
+    padding-bottom: 80px;
+}
+
+header .container {
+    max-width: 640px;
+}
+
+.profile-avatar {
+    width: 180px;
+    height: 180px;
+}
+
+/* Nome de usuário */
+.profile-username {
+    margin-bottom: 32px;
+    font-size: 1.1em;
+}
+
+/* Informações do Github */
+.numbers-item {
+    font-size: 3em;
+}
+
+.numbers-item h4 {
+    font-size: .3em;
+}
+
+.profile-link {
+    background-color: var(--header-color);
+    color: var(--bg-color);
+}
+
+/* Rodapé */
+.footer {
+    background-color: var(--header-color);
+    color: var(--bg-color);
+}
+
+.footer a {
+    color: var(--bg-color);
+}
